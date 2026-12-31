@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.2",
   "name": "logiccraft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Digital Logic Breadboard Simulator, Quine-McCluskey K-Map Synthesizer, Multi-Channel Logic Oscilloscope, 8-Bit ALU Lab, and Verilog-2001/VHDL Exporter",
   "author": {
     "name": "Sandra Schipal",
