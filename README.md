@@ -13,6 +13,10 @@ LogicCraft replaces heavyweight Java/Electron circuit simulators with a zero-dep
 5. **HDL & Silicon Forge** -- structural **Verilog-2001**, **VHDL**, **Graphviz DOT**, and **JSON Netlist** exporter.
 6. **Assistant & 6-Tab Help** -- local-first Chat and interactive documentation.
 
+## Download
+
+Windows x64, from the [releases page](https://github.com/sandraschi/logiccraft/releases): `logiccraft-<version>-setup.exe` installs for your user account and needs no admin rights. The plain programs, the Claude Desktop extension and the checksums are there too. The files are not code-signed, so Windows SmartScreen may warn: choose More info, then Run anyway.
+
 ## Feature Matrix
 
 | Capability | Status | Crate / Module |
